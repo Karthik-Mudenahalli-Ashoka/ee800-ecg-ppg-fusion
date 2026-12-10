@@ -1,0 +1,10 @@
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+torch
+wfdb
+pywavelets
+joblib
+streamlit

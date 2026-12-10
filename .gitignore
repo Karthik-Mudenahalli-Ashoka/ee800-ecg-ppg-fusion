@@ -1,0 +1,11 @@
+# data and generated files are not stored in the repo
+data/
+out/
+results*/
+demo_assets/
+*.npz
+*.zip
+*.joblib
+*.ts
+__pycache__/
+.DS_Store
